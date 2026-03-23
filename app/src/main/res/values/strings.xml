@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">TheFinder</string>
+    <string name="bank_tagline">Ваш надёжный банк</string>
+    <string name="login">Войти</string>
+    <string name="register">Создать аккаунт</string>
+    <string name="full_name">Полное имя</string>
+    <string name="phone">Номер телефона</string>
+    <string name="pin">PIN-код (4 цифры)</string>
+    <string name="create_card">Создать карту</string>
+    <string name="my_cards">Мои карты</string>
+    <string name="transfer">Перевод</string>
+    <string name="history">История</string>
+    <string name="balance">Баланс</string>
+    <string name="card_number">Номер карты</string>
+    <string name="card_holder">Владелец</string>
+    <string name="expires">Срок действия</string>
+    <string name="cvv">CVV</string>
+    <string name="welcome">Добро пожаловать</string>
+    <string name="no_cards">У вас пока нет карт</string>
+    <string name="amount">Сумма</string>
+    <string name="recipient_card">Карта получателя</string>
+    <string name="send">Отправить</string>
+    <string name="top_up">Пополнить</string>
+    <string name="logout">Выйти</string>
+    <string name="visa">VISA</string>
+    <string name="mastercard">Mastercard</string>
+    <string name="card_virtual">Виртуальная</string>
+    <string name="card_physical">Физическая</string>
+    <string name="select_card_type">Тип карты</string>
+    <string name="card_created">Карта успешно создана</string>
+    <string name="transfer_success">Перевод выполнен</string>
+    <string name="insufficient_funds">Недостаточно средств</string>
+    <string name="invalid_card">Неверный номер карты</string>
+    <string name="home">Главная</string>
+</resources>

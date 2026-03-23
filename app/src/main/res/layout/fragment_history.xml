@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/primary">
+
+    <!-- Заголовок + фильтры -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:paddingBottom="0dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="История операций" android:textColor="@color/text_primary"
+            android:textSize="22sp" android:textStyle="bold" android:layout_marginBottom="12dp" />
+
+        <!-- Фильтр по типу -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView android:id="@+id/filterAll"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="Все" android:textSize="12sp" android:textColor="@color/white"
+                android:background="@drawable/button_primary" android:layout_marginEnd="4dp" />
+
+            <TextView android:id="@+id/filterIncome"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="Входящие" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:background="@drawable/input_background" android:layout_marginEnd="4dp" />
+
+            <TextView android:id="@+id/filterOutcome"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="Исходящие" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:background="@drawable/input_background" />
+
+        </LinearLayout>
+
+        <!-- Переключатель график/список -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <TextView android:id="@+id/tabList"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="📋 Список" android:textSize="12sp" android:textColor="@color/white"
+                android:background="@drawable/button_primary" android:layout_marginEnd="4dp" />
+
+            <TextView android:id="@+id/tabChart"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="📊 График" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:background="@drawable/input_background" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- График -->
+    <com.github.mikephil.charting.charts.BarChart
+        android:id="@+id/barChart"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        android:visibility="gone" />
+
+    <!-- Список -->
+    <ListView android:id="@+id/lvHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:clipToPadding="false"
+        android:divider="@color/divider"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>

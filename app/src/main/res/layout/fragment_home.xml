@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header: logo + user name + logout -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="40dp"
+                android:src="@drawable/bank_logo"
+                android:scaleType="fitStart"
+                android:contentDescription="TheFinder"
+                android:layout_marginEnd="8dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Добро пожаловать," android:textColor="@color/text_secondary"
+                    android:textSize="12sp" />
+                <TextView android:id="@+id/tvUserName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Пользователь" android:textColor="@color/text_primary"
+                    android:textSize="17sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <Button android:id="@+id/btnChangePin"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="PIN" android:textSize="12sp"
+                android:textColor="@color/text_secondary"
+                android:background="@android:color/transparent" />
+
+            <Button android:id="@+id/btnLogout"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="Выйти" android:textSize="12sp"
+                android:textColor="@color/text_secondary"
+                android:background="@android:color/transparent" />
+        </LinearLayout>
+
+        <!-- Balance card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="24dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Общий баланс" android:textColor="#AAAACC" android:textSize="13sp" />
+
+            <TextView android:id="@+id/tvTotalBalance"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="0.00 ₽" android:textColor="@color/white"
+                android:textSize="36sp" android:textStyle="bold"
+                android:layout_marginTop="8dp" android:layout_marginBottom="16dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:id="@+id/btnTopUp"
+                    android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1"
+                    android:text="+ Пополнить" android:textSize="12sp" android:textColor="@color/white"
+                    android:background="@drawable/button_primary" android:layout_marginEnd="8dp" />
+                <Button android:id="@+id/btnQuickTransfer"
+                    android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1"
+                    android:text="↗ Перевести" android:textSize="12sp" android:textColor="@color/gold"
+                    android:background="@drawable/surface_background" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Мои карты" android:textColor="@color/text_primary"
+            android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="12dp" />
+
+        <LinearLayout android:id="@+id/cardsContainer"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button android:id="@+id/btnCreateCard"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="+ Создать карту" android:textColor="@color/white"
+            android:textSize="15sp" android:textStyle="bold"
+            android:background="@drawable/button_primary"
+            android:layout_marginTop="16dp" />
+
+        <!-- Реферальная программа -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/surface_background"
+            android:padding="16dp"
+            android:layout_marginTop="20dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🎁 Пригласи друга" android:textColor="@color/text_primary"
+                    android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="+500 ₽ каждому" android:textColor="@color/gold"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Поделитесь кодом — друг получит 500 ₽ при регистрации, и вы тоже!"
+                android:textColor="@color/text_secondary" android:textSize="12sp"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+
+                <TextView android:id="@+id/tvReferralCode"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Загрузка..." android:textColor="@color/white"
+                    android:textSize="22sp" android:textStyle="bold"
+                    android:letterSpacing="0.15" />
+
+                <Button android:id="@+id/btnShareReferral"
+                    android:layout_width="wrap_content" android:layout_height="40dp"
+                    android:text="Поделиться" android:textSize="12sp"
+                    android:textColor="@color/white"
+                    android:background="@drawable/button_primary"
+                    android:paddingStart="16dp" android:paddingEnd="16dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

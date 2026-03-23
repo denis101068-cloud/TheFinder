@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/navHome"     android:title="Главная"   android:icon="@drawable/ic_nav_home" />
+    <item android:id="@+id/navCards"    android:title="Карты"     android:icon="@drawable/ic_nav_cards" />
+    <item android:id="@+id/navTransfer" android:title="Перевод"   android:icon="@drawable/ic_nav_transfer" />
+    <item android:id="@+id/navHistory"  android:title="История"   android:icon="@drawable/ic_nav_history" />
+    <item android:id="@+id/navChat"     android:title="Помощник"  android:icon="@drawable/ic_nav_chat" />
+</menu>

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Перевод" android:textColor="@color/text_primary"
+            android:textSize="24sp" android:textStyle="bold" android:layout_marginBottom="20dp" />
+
+        <!-- Вкладки способа перевода -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal"
+            android:background="@drawable/input_background"
+            android:layout_marginBottom="20dp">
+
+            <TextView android:id="@+id/tabByCard"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="По карте" android:textSize="13sp"
+                android:textColor="@color/white"
+                android:background="@drawable/button_primary" />
+
+            <TextView android:id="@+id/tabByPhone"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:text="По телефону" android:textSize="13sp"
+                android:textColor="@color/text_secondary" />
+
+        </LinearLayout>
+
+        <!-- С карты -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="С карты" android:textColor="@color/text_secondary"
+            android:textSize="13sp" android:layout_marginBottom="8dp" />
+
+        <Spinner android:id="@+id/spinnerFromCard"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/input_background"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Блок: по номеру карты -->
+        <LinearLayout android:id="@+id/blockByCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Номер карты получателя" android:textColor="@color/text_secondary"
+                android:textSize="13sp" android:layout_marginBottom="8dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+                android:orientation="horizontal" android:layout_marginBottom="16dp">
+
+                <EditText android:id="@+id/etRecipientCard"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="0000 0000 0000 0000"
+                    android:inputType="number" android:maxLength="16"
+                    android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+                    android:background="@drawable/input_background"
+                    android:paddingStart="16dp" android:paddingEnd="16dp" />
+
+                <Button android:id="@+id/btnScanQr"
+                    android:layout_width="52dp" android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:text="📷"
+                    android:textSize="18sp"
+                    android:background="@drawable/input_background" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Блок: по номеру телефона -->
+        <LinearLayout android:id="@+id/blockByPhone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Номер телефона получателя" android:textColor="@color/text_secondary"
+                android:textSize="13sp" android:layout_marginBottom="8dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+                android:orientation="horizontal" android:layout_marginBottom="8dp">
+
+                <EditText android:id="@+id/etRecipientPhone"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="+7 (999) 000-00-00"
+                    android:inputType="phone"
+                    android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+                    android:background="@drawable/input_background"
+                    android:paddingStart="16dp" android:paddingEnd="16dp" />
+
+                <Button android:id="@+id/btnPickContact"
+                    android:layout_width="52dp" android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:text="👤"
+                    android:textSize="18sp"
+                    android:background="@drawable/input_background" />
+
+            </LinearLayout>
+
+            <!-- Найденный пользователь -->
+            <LinearLayout android:id="@+id/layoutFoundUser"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/surface_background"
+                android:padding="12dp"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone">
+
+                <TextView android:id="@+id/tvFoundUserIcon"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:gravity="center" android:text="👤"
+                    android:textSize="20sp" />
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+                    <TextView android:id="@+id/tvFoundUserName"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_primary" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvFoundUserPhone"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="12sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Избранные получатели -->
+        <LinearLayout android:id="@+id/layoutFavorites"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="8dp">
+
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="⭐ Избранные" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <Button android:id="@+id/btnAddFavorite"
+                    android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:text="+ Сохранить"
+                    android:textSize="12sp" android:textColor="@color/white"
+                    android:background="@drawable/button_primary"
+                    android:paddingStart="12dp" android:paddingEnd="12dp" />
+
+            </LinearLayout>
+
+            <ListView android:id="@+id/lvFavorites"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/surface_background"
+                android:divider="@null"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+        <!-- Сумма -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Сумма (₽)" android:textColor="@color/text_secondary"
+            android:textSize="13sp" android:layout_marginBottom="8dp" />
+
+        <EditText android:id="@+id/etAmount"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:hint="0.00" android:inputType="numberDecimal"
+            android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+            android:background="@drawable/input_background"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button android:id="@+id/btnSend"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Отправить" android:textColor="@color/white"
+            android:textSize="16sp" android:textStyle="bold"
+            android:background="@drawable/button_primary" />
+
+        <TextView android:id="@+id/tvTransferStatus"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="" android:textSize="14sp"
+            android:layout_gravity="center" android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

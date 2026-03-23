@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center_vertical"
+    android:background="@color/primary">
+
+    <TextView android:id="@+id/tvTxIcon"
+        android:layout_width="40dp" android:layout_height="40dp"
+        android:gravity="center" android:textSize="20sp"
+        android:background="@drawable/surface_background"
+        android:layout_marginEnd="12dp" />
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tvTxTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvTxDate"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary" android:textSize="12sp" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvTxAmount"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="15sp" android:textStyle="bold" />
+
+</LinearLayout>

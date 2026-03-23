@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "134076163669",
+    "project_id": "thefinder-1e894",
+    "storage_bucket": "thefinder-1e894.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134076163669:android:cc8358d6c803b5551e16dc",
+        "android_client_info": {
+          "package_name": "com.durov.thefinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE2oX2dxKoEVFlU8uBL_rFtAD7aEIGZsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
